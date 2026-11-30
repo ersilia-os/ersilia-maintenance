@@ -1,7 +1,7 @@
 # 🧪 Weekly Model Testing Report
 ---
 
-**🗓️ Date:** 2026-11-23T10:08:51Z
+**🗓️ Date:** 2026-11-30T10:08:51Z
 
 This report summarizes the results of the **weekly shallow tests** run with the `ersilia` CLI on the selected repositories from `picked_weekly.json`.
 
@@ -24,13 +24,13 @@ ersilia test <repository_name> --shallow --from_github
 
 | 🧬 repository_name | 🪪 slug | 🧭 test | ⏰ test_date |
 |--------------------|---------|---------|--------------|
-| eos12x7 | spacial-score-complexity | ✅ | 2026-11-23T10:12:05Z |
-| eos43at | molgrad-herg | ✅ | 2026-11-23T10:16:23Z |
-| eos6pbf | selfies | ✅ | 2026-11-23T10:19:30Z |
-| eos77jk | cc-signaturizer-3d-d | ✅ | 2026-11-23T10:25:32Z |
-| eos78ao | mordred | ✅ | 2026-11-23T10:29:41Z |
-| eos9bpi | antimicrobial-activity-enterobacter | ✅ | 2026-11-23T10:39:55Z |
-| eos9eyo | antimicrobial-activity-hpylori | ✅ | 2026-11-23T10:49:20Z |
-| eos2egp | chelating-groups | ✅ | 2026-11-23T10:52:39Z |
-| eos4k4f | standardization | ✅ | 2026-11-23T10:56:18Z |
-| eos5f0j | checkmol-functional-groups | ✅ | 2026-11-23T10:59:34Z |
+| eos4qda | fasmifra | ✅ | 2026-11-30T10:15:36Z |
+| eos6ru3 | whales-qmug | ✅ | 2026-11-30T10:18:53Z |
+| eos4avb | image-mol-embeddings | ✅ | 2026-11-30T10:21:19Z |
+| eos7dg4 | ntd-rule | ✅ | 2026-11-30T10:23:39Z |
+| eos7jio | rdkit-fingerprint | ✅ | 2026-11-30T10:26:04Z |
+| eos7nno | ncats-cyp2d6 | ✅ | 2026-11-30T10:30:06Z |
+| eos85mn | farm-representation | ✅ | 2026-11-30T10:33:45Z |
+| eos7pw8 | syba-synthetic-accessibility | ✅ | 2026-11-30T10:37:26Z |
+| eos7qga | datamol-smiles2canonical | ✅ | 2026-11-30T10:39:50Z |
+| eos7w6n | grover-embedding | ✅ | 2026-11-30T10:43:19Z |
