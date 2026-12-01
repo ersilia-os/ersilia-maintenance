@@ -1,16 +1,16 @@
 # 📊 Monthly Health Report
 
-**Month:** 2026-11  
-**Generated at:** 2026-11-01 01:05:05Z (UTC)
+**Month:** 2026-12  
+**Generated at:** 2026-12-01 01:19:45Z (UTC)
 
 ## 🔢 Snapshot
 
-- 📦 **Total models:** 293
+- 📦 **Total models:** 295
   - 🗄️ **Archived:** 38
-  - ✅ **Ready — passing:** 226
-  - ⏳ **Ready — not yet tested:** 11
-  - 🔴 **Ready — failing:** 4
-- ❗ **Non-archived with open issues:** 12
+  - ✅ **Ready — passing:** 240
+  - ⏳ **Ready — not yet tested:** 4
+  - 🔴 **Ready — failing:** 0
+- ❗ **Non-archived with open issues:** 6
 
 ## 🆕 Models packaged this month
 
