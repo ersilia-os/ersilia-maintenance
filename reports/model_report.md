@@ -4,24 +4,24 @@
 
 ## 📚 Model registry snapshot
 
-_Last updated: **2026-11-24 11:15:40Z** (UTC)_
+_Last updated: **2026-12-01 00:13:55Z** (UTC)_
 
 ### 🔢 Summary
 
-- 📦 **Total models:** 294
+- 📦 **Total models:** 295
   - 📂 **In progress:** 12
   - 🛠️ **In maintenance:** 0
   - 🗄️ **Archived:** 38
-- ✅ **Active/Maintenance models with no issues:** 233
-- ❗ **Active/Maintenance models with open issues:** 11
-- 🧪 **Total models tested at least once:** 244
-- ⏳ **Total models never tested:** 50
+- ✅ **Active/Maintenance models with no issues:** 239
+- ❗ **Active/Maintenance models with open issues:** 6
+- 🧪 **Total models tested at least once:** 246
+- ⏳ **Total models never tested:** 49
 
 The table below summarizes the current state of the models.
 
 | 🧬 Repository | 🪪 Slug | 📍 Status | 📦 Last packaging | 🧪 Last test | 🔖 Release | ❗ Open issues |
 |---------------|---------|-----------|-------------------|--------------|------------|----------------|
-| eos11sm | known-antibiotic-resemblance | Ready | 2026-10-07 | 2026-08-03T11:19:41Z | v1.0.2 | 🟢 0 |
+| eos11sm | known-antibiotic-resemblance | Ready | 2026-10-07 | 2026-08-03T11:19:41Z | v1.0.3 | 🟢 0 |
 | eos11sr | emfps | Archived | 2025-12-24 | 2025-12-11T15:23:58Z | v1.1.0 | — |
 | eos12x7 | spacial-score-complexity | Ready | 2026-03-23 | 2026-11-23T10:12:05Z | v1.0.3 | 🟢 0 |
 | eos1579 | metabokiller | Archived | — | — | — | — |
@@ -36,15 +36,15 @@ The table below summarizes the current state of the models.
 | eos1bgt | coconut-similarity | Ready | 2026-10-29 | 2026-11-02T10:14:59Z | v1.0.2 | 🟢 0 |
 | eos1d7r | small-world-zinc | Ready | 2026-09-14 | 2026-08-03T12:05:46Z | v2.0.0 | 🟢 0 |
 | eos1j4h | morgan-fingerprint-embedding | In progress | — | — | — | 🔴 -1 |
-| eos1klk | lazychemvis-reference-library | Ready | 2026-09-25 | — | v2.0.0 | 🟢 0 |
+| eos1klk | lazychemvis-reference-library | Ready | 2026-11-30 | — | v3.0.0 | 🟢 0 |
 | eos1lb5 | mycobacterium-permeability | Ready | 2026-11-23 | 2026-08-07T08:18:55Z | v4.0.0 | 🟢 0 |
-| eos1ltv | simg-chemical-embeddings | Ready | 2026-11-16 | 2026-11-02T08:44:06Z | v2.0.1 | 🟢 0 |
+| eos1ltv | simg-chemical-embeddings | Ready | 2026-11-30 | 2026-11-02T08:44:06Z | v2.1.0 | 🟢 0 |
 | eos1mxi | smiles-pe | Ready | 2025-10-17 | 2026-08-03T12:10:53Z | v1.0.2 | 🟢 0 |
 | eos1n4b | hdac3-inhibition | Ready | 2025-10-10 | 2026-08-03T11:48:05Z | v1.0.2 | 🟢 0 |
-| eos1noy | chembl-sampler | Ready | 2026-08-31 | 2026-08-03T12:15:43Z | v2.0.2 | 🟢 0 |
+| eos1noy | chembl-sampler | Ready | 2026-08-31 | 2026-08-03T12:15:43Z | v2.0.3 | 🟢 0 |
 | eos1pu1 | cardiotox-dictrank | Ready | 2026-03-19 | 2026-08-31T12:11:44Z | v1.1.0 | 🟢 0 |
 | eos1soi | non-growing-antimicrobial | Ready | 2026-11-23 | 2026-10-30T12:02:28Z | v3.0.0 | 🟢 0 |
-| eos1tt2 | mole-embeddings | Ready | 2026-08-29 | 2026-08-31T10:22:46Z | v1.0.1 | 🟡 1 |
+| eos1tt2 | mole-embeddings | Ready | 2026-11-24 | 2026-08-31T10:22:46Z | v1.1.0 | 🟢 0 |
 | eos1ut3 | molfeat-usrcat | Ready | 2026-08-31 | 2026-08-03T11:56:23Z | v2.0.2 | 🟢 0 |
 | eos1vms | chembl-multitask-descriptor | Ready | 2026-11-19 | 2026-08-10T10:47:21Z | v1.1.0 | 🟢 0 |
 | eos1xje | biogpt-embeddings | Archived | — | — | — | — |
@@ -58,7 +58,7 @@ The table below summarizes the current state of the models.
 | eos24ur | whales-scaled | Archived | — | — | — | — |
 | eos26a4 | lazychemvis-coconut | Ready | 2026-11-19 | — | v2.0.0 | 🟢 0 |
 | eos2a9n | chembl-similarity | Ready | 2026-09-01 | 2026-07-13T12:13:12Z | v2.0.2 | 🟢 0 |
-| eos2b6f | pkasolver | Ready | 2026-11-12 | 2026-09-07T13:24:12Z | v1.1.1 | 🟢 0 |
+| eos2b6f | pkasolver | Ready | 2026-11-12 | 2026-09-07T13:24:12Z | v1.1.2 | 🟢 0 |
 | eos2db3 | chemical-space-projections-chemdiv | Ready | 2026-11-19 | 2026-08-10T11:29:27Z | v2.0.0 | 🟢 0 |
 | eos2e3s | antimicrobial-activity-paeruginosa | Ready | 2026-11-18 | 2026-07-07T11:08:52Z | v5.0.0 | 🟢 0 |
 | eos2egp | chelating-groups | Ready | 2026-06-04 | 2026-11-23T10:52:39Z | v1.0.2 | 🟢 0 |
@@ -66,10 +66,10 @@ The table below summarizes the current state of the models.
 | eos2gth | maip-malaria-surrogate | Archived | 2025-11-19 | 2026-08-10T11:35:07Z | v1.0.0 | — |
 | eos2gw4 | ersilia-compound-embedding | Ready | 2026-08-31 | 2026-08-10T11:40:14Z | v2.0.2 | 🟢 0 |
 | eos2h1r | cc-signaturizer-3d-c | Ready | 2025-12-30 | 2026-08-10T11:47:53Z | v1.1.1 | 🟢 0 |
-| eos2hbd | passive-permeability | Ready | 2025-11-14 | 2026-07-20T11:11:51Z | v1.0.2 | 🟢 0 |
-| eos2hzy | pubchem-sampler | Ready | 2026-09-14 | 2026-09-15T13:51:21Z | v3.0.0 | 🟢 0 |
+| eos2hbd | passive-permeability | Ready | 2025-11-14 | 2026-07-20T11:11:51Z | v1.0.2 | 🟡 1 |
+| eos2hzy | pubchem-sampler | Ready | 2026-09-14 | 2026-09-15T13:51:21Z | v3.0.1 | 🟢 0 |
 | eos2i82 | pksmart | Archived | — | — | — | — |
-| eos2ko4 | workflow-sandbox-test | Test | 2026-11-24 | — | v1.0.0 | 🟢 0 |
+| eos2ko4 | workflow-sandbox-test | Test | 2026-11-24 | — | v1.0.0 | 🔴 -1 |
 | eos2l0q | schisto-swisstph | Ready | 2026-11-23 | 2026-09-01T13:39:30Z | v4.0.0 | 🟢 0 |
 | eos2lm8 | smiles-transformer | Ready | 2026-11-18 | 2026-08-24T10:22:56Z | v3.0.0 | 🟢 0 |
 | eos2lqb | hob-pre | Ready | 2026-11-19 | 2026-09-07T13:34:51Z | v1.1.0 | 🟢 0 |
@@ -99,13 +99,13 @@ The table below summarizes the current state of the models.
 | eos3b5e | molecular-weight | Ready | 2026-02-04 | 2026-09-14T10:43:31Z | v1.0.2 | 🟢 0 |
 | eos3cf4 | molfeat-chemgpt | Archived | 2025-12-03 | — | v1.0.0 | — |
 | eos3d3r | — | Archived | — | — | — | — |
-| eos3dys | coadd-antimicrobial-activity | Ready | 2026-10-06 | 2026-11-09T10:40:02Z | v2.0.1 | 🟡 1 |
+| eos3dys | coadd-antimicrobial-activity | Ready | 2026-11-24 | 2026-11-09T10:40:02Z | v3.0.0 | 🟢 0 |
 | eos3e6s | chembl-decoys | Ready | 2026-11-12 | 2026-09-14T10:50:15Z | v1.1.1 | 🟢 0 |
-| eos3ev6 | ncats-cyp3a4 | Ready | 2025-10-17 | 2026-09-14T11:02:49Z | v1.0.2 | 🟢 0 |
-| eos3f8h | eu-openscreen-hts | Ready | 2026-10-06 | 2026-08-17T10:36:10Z | v2.0.1 | 🟡 1 |
+| eos3ev6 | ncats-cyp3a4 | Ready | 2026-11-27 | 2026-09-14T11:02:49Z | v1.1.0 | 🟢 0 |
+| eos3f8h | eu-openscreen-hts | Ready | 2026-11-24 | 2026-08-17T10:36:10Z | v3.0.0 | 🟢 0 |
 | eos3kcw | small-world-wuxi | Ready | 2026-09-14 | 2026-09-28T10:35:57Z | v2.0.0 | 🟢 0 |
 | eos3l5f | clamp | Ready | 2026-11-10 | 2026-09-14T11:07:04Z | v2.0.1 | 🟢 0 |
-| eos3le9 | hepg2-mmv | Ready | 2026-11-23 | 2026-09-21T10:36:59Z | v2.0.0 | 🟢 0 |
+| eos3le9 | hepg2-mmv | Ready | 2026-11-23 | 2026-09-21T10:36:59Z | v2.0.1 | 🟢 0 |
 | eos3lyd | efflux-avoidance-gram-negative | Ready | 2026-11-23 | 2026-10-30T12:19:13Z | v3.0.0 | 🟢 0 |
 | eos3mk2 | bbbp-marine-kinase-inhibitors | Ready | 2026-04-13 | 2026-09-21T10:47:15Z | v2.0.1 | 🟢 0 |
 | eos3nl8 | COVID-19-Drug-Repurposing | Archived | — | — | — | — |
@@ -114,7 +114,7 @@ The table below summarizes the current state of the models.
 | eos3sa2 | — | Archived | — | — | — | — |
 | eos3ujl | mtb-permeability | Ready | 2025-10-23 | 2026-09-21T10:51:43Z | v1.0.2 | 🟢 0 |
 | eos3wac | moldeberta-smiles-encoder | Ready | 2026-07-01 | 2026-07-13T11:11:05Z | v1.0.2 | 🟢 0 |
-| eos3wzy | qupkake | Ready | 2026-11-03 | 2026-04-13T11:25:02Z | v2.0.0 | 🟡 1 |
+| eos3wzy | qupkake | Ready | 2026-11-03 | 2026-04-13T11:25:02Z | v2.0.0 | 🟢 0 |
 | eos3xhm | hades-oral-druglikeness | Ready | 2026-08-28 | 2026-08-31T10:30:32Z | v1.0.1 | 🟢 0 |
 | eos3xip | grover-qm8 | Ready | 2026-11-16 | 2026-09-21T10:59:35Z | v1.2.1 | 🟢 0 |
 | eos3zur | molfeat-estate | Ready | 2026-08-31 | 2026-09-21T11:06:09Z | v2.0.2 | 🟢 0 |
@@ -122,12 +122,12 @@ The table below summarizes the current state of the models.
 | eos43at | molgrad-herg | Ready | 2025-09-17 | 2026-11-23T10:16:23Z | v1.0.2 | 🟢 0 |
 | eos43d6 | antimicrobial-activity-mtuberculosis | Ready | 2026-11-18 | 2026-11-18T12:47:23Z | v5.0.0 | 🟢 0 |
 | eos44zp | ncats-cyp450 | Archived | — | — | — | — |
-| eos45di | lazychemvis-enamine-hl | Ready | 2026-11-19 | — | v2.0.0 | 🟢 0 |
+| eos45di | lazychemvis-enamine-hl | Ready | 2026-11-30 | — | v3.0.0 | 🟢 0 |
 | eos46ev | chemtb | Ready | 2026-10-07 | 2026-09-21T11:11:40Z | v1.1.1 | 🟢 0 |
 | eos481p | grover-toxcast | Ready | 2026-11-03 | 2026-09-28T10:19:21Z | v1.1.1 | 🟢 0 |
-| eos48ue | surrogate-adme | Ready | 2026-09-17 | 2026-09-21T10:18:53Z | v1.0.1 | 🟢 0 |
+| eos48ue | surrogate-adme | Ready | 2026-09-17 | 2026-09-21T10:18:53Z | v1.0.1 | 🟡 1 |
 | eos4an7 | antimicrobial-activity-pfalciparum | Ready | 2026-11-18 | 2026-11-16T10:41:28Z | v5.0.0 | 🟢 0 |
-| eos4avb | image-mol-embeddings | Ready | 2026-11-23 | 2026-05-20T08:40:20Z | v3.0.0 | 🟢 0 |
+| eos4avb | image-mol-embeddings | Ready | 2026-11-23 | 2026-11-30T10:21:19Z | v3.0.0 | 🟢 0 |
 | eos4b8j | gdbchembl-similarity | Ready | 2026-09-01 | 2026-09-28T10:39:45Z | v2.0.2 | 🟢 0 |
 | eos4cxk | image-mol-sars-cov2 | Ready | 2026-10-07 | 2026-09-28T10:23:52Z | v2.0.1 | 🟢 0 |
 | eos4d2y | template-model | In progress | — | — | — | 🔴 -1 |
@@ -141,12 +141,12 @@ The table below summarizes the current state of the models.
 | eos4k4f | standardization | Ready | 2026-11-03 | 2026-11-23T10:56:18Z | v2.0.0 | 🟢 0 |
 | eos4n4d | gram-negative-accumulation | Ready | 2026-10-30 | 2026-10-12T10:45:24Z | v1.1.0 | 🟢 0 |
 | eos4q1a | crem-mutate | Ready | 2026-10-26 | 2026-09-28T11:03:35Z | v4.0.0 | 🟢 0 |
-| eos4qda | fasmifra | Ready | 2026-11-23 | — | v3.0.0 | 🟢 0 |
+| eos4qda | fasmifra | Ready | 2026-11-23 | 2026-11-30T10:15:36Z | v3.0.0 | 🟢 0 |
 | eos4r1g | entry-classifier | Ready | 2026-11-23 | 2026-10-30T13:39:00Z | v3.0.0 | 🟢 0 |
 | eos4rta | malaria-mmv | Ready | 2026-11-23 | 2026-11-24T11:03:05Z | v3.0.0 | 🟢 0 |
 | eos4rw4 | cddd-onnx | Ready | 2026-11-19 | 2026-10-05T11:54:48Z | v2.1.0 | 🟢 0 |
 | eos4se9 | smiles2iupac | Ready | 2026-11-19 | 2026-11-24T09:27:11Z | v1.1.0 | 🟢 0 |
-| eos4tcc | bayesherg | Ready | 2026-10-15 | 2026-11-24T08:06:45Z | v1.0.2 | 🟢 0 |
+| eos4tcc | bayesherg | Ready | 2026-11-30 | 2026-11-24T08:06:45Z | v2.0.0 | 🟢 0 |
 | eos4u6p | cc-signaturizer | Ready | 2026-11-20 | 2026-10-26T10:49:55Z | v2.1.0 | 🟢 0 |
 | eos4wt0 | morgan-binary-fps | Ready | 2026-08-31 | 2026-10-12T10:49:09Z | v2.0.2 | 🟢 0 |
 | eos4x30 | pmapper-3d | Ready | 2026-08-31 | 2026-10-12T10:56:27Z | v2.0.2 | 🟢 0 |
@@ -166,14 +166,14 @@ The table below summarizes the current state of the models.
 | eos5bsw | ecoli-retention | Ready | 2026-11-23 | 2026-11-24T08:43:49Z | v3.0.0 | 🟢 0 |
 | eos5cl7 | ngonorrhoeae-inhibition | Ready | 2026-11-23 | 2026-10-19T12:14:10Z | v5.0.0 | 🟢 0 |
 | eos5dti | chembl-abaumannii | Archived | 2025-08-27 | — | v1.0.0 | — |
-| eos5eya | antimicrobial-activity-ecoli | Ready | 2026-11-18 | 2026-11-16T10:50:30Z | v5.0.0 | 🟢 0 |
+| eos5eya | antimicrobial-activity-ecoli | Ready | 2026-11-18 | 2026-11-16T10:50:30Z | v5.0.1 | 🟢 0 |
 | eos5f0j | checkmol-functional-groups | Ready | 2026-06-02 | 2026-11-23T10:59:34Z | v1.0.2 | 🟢 0 |
-| eos5g6m | glacier-embeddings | Ready | 2026-10-05 | 2026-08-17T10:43:57Z | v1.0.2 | 🟢 0 |
+| eos5g6m | glacier-embeddings | Ready | 2026-11-26 | 2026-08-17T10:43:57Z | v1.1.0 | 🟢 0 |
 | eos5gge | dili-predictor | Ready | 2025-12-01 | 2026-08-24T11:27:16Z | v1.0.2 | 🟢 0 |
 | eos5guo | erg-fingerprints | Ready | 2026-08-31 | 2026-07-07T14:09:40Z | v2.0.2 | 🟢 0 |
-| eos5j3l | enscondflow-shape | Ready | 2026-09-23 | 2026-10-05T11:31:43Z | v1.0.1 | 🟡 1 |
+| eos5j3l | enscondflow-shape | Ready | 2026-11-25 | 2026-10-05T11:31:43Z | v1.1.0 | 🟢 0 |
 | eos5jv3 | mycopermenet | Ready | 2026-08-14 | 2026-07-13T11:16:54Z | v2.0.2 | 🟢 0 |
-| eos5jz9 | ncats-cyp2c9 | Ready | 2025-10-17 | 2026-07-07T14:18:39Z | v1.0.2 | 🟢 0 |
+| eos5jz9 | ncats-cyp2c9 | Ready | 2026-11-27 | 2026-07-07T14:18:39Z | v1.1.0 | 🟢 0 |
 | eos5mnx | sand-shape-descriptor | Ready | 2026-08-03 | 2026-08-17T10:50:27Z | v1.0.2 | 🟢 0 |
 | eos5nqn | gneprop-ecoli | Ready | 2026-11-19 | 2026-11-24T08:57:01Z | v2.1.0 | 🟢 0 |
 | eos5pt8 | druglikeness-unsupervised | Ready | 2025-11-16 | 2026-10-26T11:19:32Z | v1.1.1 | 🟢 0 |
@@ -186,11 +186,11 @@ The table below summarizes the current state of the models.
 | eos60mw | cidalsdb | Ready | 2026-04-24 | 2026-05-04T11:12:43Z | v1.0.2 | 🟡 1 |
 | eos633t | moler-enamine-blocks | Ready | 2026-10-26 | 2026-10-05T12:16:17Z | v5.0.1 | 🟢 0 |
 | eos65rt | deepfl-logp | Ready | 2025-10-13 | 2026-07-27T11:13:41Z | v1.0.2 | 🟢 0 |
-| eos694w | reinvent4-mol2mol-medium-similarity | Ready | 2026-10-26 | 2026-11-02T11:35:57Z | v2.0.1 | 🟢 0 |
-| eos69e6 | pgmg-pharmacophore | Ready | 2026-11-03 | 2026-08-17T11:46:11Z | v3.0.0 | 🟡 1 |
+| eos694w | reinvent4-mol2mol-medium-similarity | Ready | 2026-11-24 | 2026-11-02T11:35:57Z | v2.1.0 | 🟢 0 |
+| eos69e6 | pgmg-pharmacophore | Ready | 2026-11-25 | 2026-08-17T11:46:11Z | v3.1.0 | 🟢 0 |
 | eos69jj | neisseria-gonorrhoeae-activity | Ready | 2026-06-26 | 2026-07-13T11:24:58Z | v1.0.2 | 🟢 0 |
 | eos69mr | reinvent4-linkinvent | In progress | — | — | — | 🔴 -1 |
-| eos69p9 | ssl-gcn-tox21 | Ready | 2026-05-20 | 2026-11-02T11:52:48Z | v1.0.2 | 🟢 0 |
+| eos69p9 | ssl-gcn-tox21 | Ready | 2026-11-27 | 2026-11-02T11:52:48Z | v1.2.0 | 🟢 0 |
 | eos6a1h | cocograph-small | Ready | 2026-10-26 | 2026-08-31T11:41:04Z | v1.1.0 | 🟢 0 |
 | eos6ao8 | molgrad-ppb | Ready | 2026-11-03 | 2026-11-02T11:40:08Z | v1.1.1 | 🟢 0 |
 | eos6aun | rxn-fingerprint | Ready | 2026-10-13 | 2026-11-02T11:46:41Z | v2.1.1 | 🟢 0 |
@@ -204,7 +204,7 @@ The table below summarizes the current state of the models.
 | eos6ost | reinvent4-libinvent | Ready | 2026-11-23 | 2026-08-17T14:37:34Z | v5.1.0 | 🟢 0 |
 | eos6pbf | selfies | Ready | 2026-11-03 | 2026-11-23T10:19:30Z | v1.1.1 | 🟢 0 |
 | eos6pj2 | nafm-embeddings | Ready | 2026-08-03 | 2026-08-17T11:52:40Z | v1.0.2 | 🟢 0 |
-| eos6ru3 | whales-qmug | Ready | 2026-11-19 | — | v3.0.0 | 🔴 -1 |
+| eos6ru3 | whales-qmug | Ready | 2026-11-19 | 2026-11-30T10:18:53Z | v3.0.0 | 🟢 0 |
 | eos6ru5 | drugbank-11k-similarity-search | In progress | — | — | — | 🔴 -1 |
 | eos6tg8 | natural-product-fingerprint | Ready | 2026-10-07 | 2026-10-12T11:16:08Z | v3.0.1 | 🟢 0 |
 | eos6tpo | chebifier | Ready | 2026-09-17 | 2026-07-07T15:04:46Z | v4.0.2 | 🟢 0 |
@@ -222,23 +222,23 @@ The table below summarizes the current state of the models.
 | eos7akz | pred-ms | Archived | — | — | — | — |
 | eos7asg | padel | Archived | 2026-04-14 | 2026-04-20T10:45:22Z | v1.0.0 | — |
 | eos7d58 | admet-ai-percentile | Archived | 2026-04-14 | 2026-04-20T10:53:21Z | v1.0.0 | — |
-| eos7dg4 | ntd-rule | Ready | 2026-06-04 | 2026-06-15T12:18:16Z | v1.0.2 | 🟢 0 |
+| eos7dg4 | ntd-rule | Ready | 2026-06-04 | 2026-11-30T10:23:39Z | v1.0.2 | 🟢 0 |
 | eos7e3s | dili-pred | Archived | — | — | — | — |
 | eos7emx | small-world-sampler | Archived | — | — | — | — |
 | eos7eos | synfrag-accessibility | Ready | 2026-10-08 | 2026-10-12T10:29:24Z | v1.0.1 | 🟢 0 |
 | eos7iak | antimicrobial-activity-campylobacter | Ready | 2026-11-18 | 2026-11-09T11:06:11Z | v5.0.0 | 🟢 0 |
 | eos7ike | entry-rules | Ready | 2026-07-06 | 2026-07-06T15:03:35Z | v1.1.2 | 🟢 0 |
-| eos7jio | rdkit-fingerprint | Ready | 2026-08-31 | 2026-06-15T12:44:32Z | v2.0.2 | 🟢 0 |
+| eos7jio | rdkit-fingerprint | Ready | 2026-08-31 | 2026-11-30T10:26:04Z | v2.0.2 | 🟢 0 |
 | eos7jlv | gdbmedchem-similarity | Ready | 2026-10-15 | 2026-07-06T14:27:03Z | v2.1.1 | 🟢 0 |
 | eos7jur | retromol-fingerprint | Ready | 2026-09-18 | 2026-09-21T10:23:22Z | v1.0.1 | 🟢 0 |
-| eos7kpb | h3d-virtual-screening-cascade | Ready | 2026-07-06 | 2026-07-07T06:53:05Z | v1.1.1 | 🟢 0 |
+| eos7kpb | h3d-virtual-screening-cascade | Ready | 2026-11-24 | 2026-07-07T06:53:05Z | v1.2.0 | 🟢 0 |
 | eos7l5m | efflux-gram-negative | Ready | 2026-11-23 | 2026-07-06T11:57:24Z | v3.0.0 | 🟢 0 |
 | eos7m30 | admet-ai-exact | Ready | 2026-07-06 | 2026-07-06T12:10:06Z | v1.0.2 | 🟢 0 |
-| eos7nno | ncats-cyp2d6 | Ready | 2025-10-17 | 2026-06-15T12:24:21Z | v1.0.2 | 🟢 0 |
-| eos7pw8 | syba-synthetic-accessibility | Ready | 2026-10-13 | 2026-06-22T12:38:52Z | v1.1.1 | 🟢 0 |
-| eos7qga | datamol-smiles2canonical | Ready | 2026-11-19 | 2026-06-22T12:42:50Z | v1.1.0 | 🟢 0 |
+| eos7nno | ncats-cyp2d6 | Ready | 2026-11-27 | 2026-11-30T10:30:06Z | v1.1.0 | 🟢 0 |
+| eos7pw8 | syba-synthetic-accessibility | Ready | 2026-10-13 | 2026-11-30T10:37:26Z | v1.1.1 | 🟢 0 |
+| eos7qga | datamol-smiles2canonical | Ready | 2026-11-19 | 2026-11-30T10:39:50Z | v1.1.0 | 🟢 0 |
 | eos7s53 | mtbaim | Ready | 2026-10-20 | 2026-10-26T10:25:43Z | v1.0.1 | 🟢 0 |
-| eos7w6n | grover-embedding | Ready | 2026-08-31 | 2026-06-22T12:48:42Z | v2.0.2 | 🟢 0 |
+| eos7w6n | grover-embedding | Ready | 2026-08-31 | 2026-11-30T10:43:19Z | v2.0.2 | 🟢 0 |
 | eos7ye0 | chemfh | Ready | 2026-11-20 | 2026-07-06T16:34:24Z | v3.0.0 | 🟢 0 |
 | eos7yti | osm-series4 | Ready | 2026-11-23 | 2026-06-22T13:03:10Z | v3.0.0 | 🟢 0 |
 | eos80al | hit-locator-similarity | Ready | 2026-10-28 | 2026-11-02T10:24:37Z | v1.0.1 | 🟢 0 |
@@ -250,9 +250,9 @@ The table below summarizes the current state of the models.
 | eos81zy | antimicrobial-activity-efaecium | Ready | 2026-11-18 | 2026-11-16T11:21:19Z | v6.0.0 | 🟢 0 |
 | eos82v1 | smi-ted | Ready | 2026-02-11 | 2026-06-22T13:20:16Z | v1.1.3 | 🟢 0 |
 | eos8451 | grover-esol | Ready | 2026-07-06 | 2026-07-06T14:15:04Z | v1.1.1 | 🟢 0 |
-| eos84nf | genmol-superstructure | Ready | 2026-11-03 | 2026-08-17T13:57:29Z | v1.1.1 | 🟡 1 |
+| eos84nf | genmol-superstructure | Ready | 2026-11-25 | 2026-08-17T13:57:29Z | v1.2.0 | 🟢 0 |
 | eos85a3 | grover-lipo | Ready | 2026-07-06 | 2026-07-06T14:00:16Z | v1.1.1 | 🟢 0 |
-| eos85mn | farm-representation | Ready | 2026-06-03 | 2026-06-15T12:29:55Z | v1.1.1 | 🟢 0 |
+| eos85mn | farm-representation | Ready | 2026-06-03 | 2026-11-30T10:33:45Z | v1.1.1 | 🟢 0 |
 | eos8698 | enamine-real-similarity | Ready | 2026-11-03 | 2026-11-16T10:18:37Z | v1.0.2 | 🟢 0 |
 | eos88ir | chemical-dice-embeddings | Ready | 2026-10-02 | 2026-10-12T10:35:43Z | v1.0.1 | 🟢 0 |
 | eos8a4x | rdkit-descriptors | Ready | 2025-12-22 | 2026-06-29T12:03:05Z | v1.1.2 | 🟢 0 |
@@ -276,11 +276,11 @@ The table below summarizes the current state of the models.
 | eos8sgp | template-model | In progress | — | — | — | 🔴 -1 |
 | eos8ub5 | chemical-space-projections-coconut | Ready | 2026-11-19 | 2026-07-27T11:35:37Z | v2.0.0 | 🟢 0 |
 | eos8v1a | antimicrobial-activity-smansoni | Ready | 2026-11-18 | 2026-11-16T11:38:33Z | v5.0.0 | 🟢 0 |
-| eos8vud | squid | Ready | 2026-09-28 | 2026-08-03T08:51:05Z | v3.0.0 | 🟢 0 |
+| eos8vud | squid | Ready | 2026-11-24 | 2026-08-03T08:51:05Z | v4.0.0 | 🟢 0 |
 | eos8zvb | pymolgen | Ready | 2026-10-04 | 2026-08-17T14:03:53Z | v2.0.0 | 🟢 0 |
 | eos92m1 | transpharmer | Ready | 2026-11-02 | 2026-10-05T11:37:51Z | v2.0.0 | 🟢 0 |
 | eos92sw | etoxpred | Ready | 2026-11-13 | 2026-07-20T11:18:13Z | v1.1.1 | 🟢 0 |
-| eos935d | meta-trans | Ready | 2026-10-28 | 2026-07-20T11:31:01Z | v3.0.1 | 🟡 1 |
+| eos935d | meta-trans | Ready | 2026-11-26 | 2026-07-20T11:31:01Z | v4.0.0 | 🟢 0 |
 | eos93h2 | image-mol-gpcr | Ready | 2026-11-03 | 2026-07-13T11:34:14Z | v1.1.1 | 🟢 0 |
 | eos96f4 | digitization-complexity | Ready | 2026-11-12 | 2026-07-27T11:43:09Z | v1.2.1 | 🟢 0 |
 | eos96ia | molgrad-cyp3a4 | Ready | 2026-11-03 | 2026-07-20T11:37:30Z | v1.1.1 | 🟢 0 |
@@ -288,13 +288,14 @@ The table below summarizes the current state of the models.
 | eos9aqt | delfta-qm | In progress | — | — | — | 🔴 -1 |
 | eos9b1c | molport-similarity | Ready | 2026-11-02 | 2026-11-16T10:24:20Z | v1.0.1 | 🟢 0 |
 | eos9be7 | chemnet-distance | Archived | — | — | — | — |
-| eos9bpi | antimicrobial-activity-enterobacter | Ready | 2026-11-18 | 2026-11-23T10:39:55Z | v5.0.0 | 🟢 0 |
+| eos9bll | pkasso | Ready | 2026-11-27 | — | v1.0.0 | 🟢 0 |
+| eos9bpi | antimicrobial-activity-enterobacter | Ready | 2026-11-18 | 2026-11-23T10:39:55Z | v5.0.1 | 🟢 0 |
 | eos9c7k | medchem17-similarity | Ready | 2026-09-01 | 2026-07-20T11:42:25Z | v2.0.2 | 🟢 0 |
 | eos9cra | cc-signaturizer | In progress | — | — | — | 🔴 -1 |
 | eos9cvt | permeability-efflux-mtl | Ready | 2026-03-03 | 2026-08-24T11:35:08Z | v1.0.2 | 🟢 0 |
-| eos9ei3 | sa-score | Ready | 2025-09-15 | 2026-07-20T11:47:31Z | v1.0.2 | 🟢 0 |
+| eos9ei3 | sa-score | Ready | 2026-11-27 | 2026-07-20T11:47:31Z | v1.1.0 | 🟢 0 |
 | eos9eyo | antimicrobial-activity-hpylori | Ready | 2026-11-18 | 2026-11-23T10:49:20Z | v5.0.0 | 🟢 0 |
-| eos9f6t | chemprop-sars-cov-inhibition | Ready | 2025-10-08 | 2026-07-20T11:56:58Z | v1.0.2 | 🟢 0 |
+| eos9f6t | chemprop-sars-cov-inhibition | Ready | 2026-11-27 | 2026-07-20T11:56:58Z | v1.1.0 | 🟢 0 |
 | eos9f7c | paeruginosa-permeation | Ready | 2026-11-23 | 2026-07-13T11:42:27Z | v3.0.0 | 🟢 0 |
 | eos9gg2 | chemical-space-projections-drugbank | Ready | 2026-11-19 | 2026-07-27T11:51:50Z | v2.0.0 | 🟢 0 |
 | eos9ivc | anti-mtb-seattle | Ready | 2026-11-23 | 2026-08-07T07:24:01Z | v3.0.0 | 🟢 0 |
@@ -303,7 +304,7 @@ The table below summarizes the current state of the models.
 | eos9o72 | chemeleon | Ready | 2026-10-22 | 2026-07-20T12:11:56Z | v2.1.1 | 🟢 0 |
 | eos9p4a | deep-dl | Ready | 2026-04-23 | 2026-07-20T12:18:05Z | v1.1.1 | 🟢 0 |
 | eos9p57 | crem-grow | Ready | 2026-10-26 | 2026-10-05T11:42:54Z | v1.1.0 | 🟢 0 |
-| eos9q2i | mol-jepa | Ready | 2026-10-23 | 2026-09-14T10:18:44Z | v1.1.1 | 🟢 0 |
+| eos9q2i | mol-jepa | Ready | 2026-11-25 | 2026-09-14T10:18:44Z | v1.2.0 | 🟢 0 |
 | eos9sa2 | bayesian-drug-likeness | Archived | — | — | — | — |
 | eos9taz | moler-enamine-fragments | Ready | 2026-10-26 | 2026-07-27T12:19:06Z | v5.1.0 | 🟢 0 |
 | eos9tyg | ncats-pampa74 | Ready | 2026-10-15 | 2026-08-06T15:29:07Z | v1.0.2 | 🟢 0 |
@@ -314,7 +315,7 @@ The table below summarizes the current state of the models.
 | eos9yui | natural-product-likeness | Ready | 2026-11-12 | 2026-08-03T11:14:15Z | v1.1.1 | 🟢 0 |
 | eos9yy1 | ncats-hlcs | Ready | 2026-08-06 | 2026-08-06T15:17:27Z | v1.0.2 | 🟢 0 |
 | eos9zfb | — | Archived | — | — | — | — |
-| eos9zw0 | molpmofit | Ready | 2026-10-15 | 2026-10-26T11:13:52Z | v3.0.1 | 🟢 0 |
+| eos9zw0 | molpmofit | Ready | 2026-10-15 | 2026-10-26T11:13:52Z | v3.0.1 | 🟡 1 |
 
 
 <------END TABLE
