@@ -1,7 +1,7 @@
 # 🧪 Weekly Model Testing Report
 ---
 
-**🗓️ Date:** 2026-11-30T10:08:51Z
+**🗓️ Date:** 2026-12-07T10:08:17Z
 
 This report summarizes the results of the **weekly shallow tests** run with the `ersilia` CLI on the selected repositories from `picked_weekly.json`.
 
@@ -24,13 +24,13 @@ ersilia test <repository_name> --shallow --from_github
 
 | 🧬 repository_name | 🪪 slug | 🧭 test | ⏰ test_date |
 |--------------------|---------|---------|--------------|
-| eos4qda | fasmifra | ✅ | 2026-11-30T10:15:36Z |
-| eos6ru3 | whales-qmug | ✅ | 2026-11-30T10:18:53Z |
-| eos4avb | image-mol-embeddings | ✅ | 2026-11-30T10:21:19Z |
-| eos7dg4 | ntd-rule | ✅ | 2026-11-30T10:23:39Z |
-| eos7jio | rdkit-fingerprint | ✅ | 2026-11-30T10:26:04Z |
-| eos7nno | ncats-cyp2d6 | ✅ | 2026-11-30T10:30:06Z |
-| eos85mn | farm-representation | ✅ | 2026-11-30T10:33:45Z |
-| eos7pw8 | syba-synthetic-accessibility | ✅ | 2026-11-30T10:37:26Z |
-| eos7qga | datamol-smiles2canonical | ✅ | 2026-11-30T10:39:50Z |
-| eos7w6n | grover-embedding | ✅ | 2026-11-30T10:43:19Z |
+| eos9bll | pkasso | ✅ | 2026-12-07T10:38:16Z |
+| eos3wzy | qupkake | ✅ | 2026-12-07T10:49:07Z |
+| eos7yti | osm-series4 | ✅ | 2026-12-07T10:58:32Z |
+| eos80ch | malaria-mam | ✅ | 2026-12-07T11:01:56Z |
+| eos82v1 | smi-ted | ✅ | 2026-12-07T11:07:57Z |
+| eos8a4x | rdkit-descriptors | ✅ | 2026-12-07T11:10:54Z |
+| eos8a5g | molbloom | ✅ | 2026-12-07T11:13:57Z |
+| eos8aa5 | kgpgt-embedding | ✅ | 2026-12-07T11:22:13Z |
+| eos8d8a | mycpermcheck | ✅ | 2026-12-07T11:31:15Z |
+| eos8fma | stoned-sampler | ✅ | 2026-12-07T11:35:56Z |
