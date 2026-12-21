@@ -1,82 +1,82 @@
 [
   {
-    "repository_name": "eos8fth",
-    "slug": "redial-2020",
+    "repository_name": "eos7ye0",
+    "slug": "chemfh",
     "priority_score": 167,
-    "last_test_date": "2026-06-29T12:36:07Z",
+    "last_test_date": "2026-07-06T16:34:24Z",
     "last_packaging_date": "2026-11-20",
     "open_issues": 0
   },
   {
-    "repository_name": "eos8h6g",
-    "slug": "avalon",
+    "repository_name": "eos81ew",
+    "slug": "ncats-pampa5",
     "priority_score": 167,
-    "last_test_date": "2026-06-29T12:39:54Z",
-    "last_packaging_date": "2026-10-07",
+    "last_test_date": "2026-07-06T10:10:47Z",
+    "last_packaging_date": "2026-07-06",
     "open_issues": 0
   },
   {
-    "repository_name": "eos8ioa",
-    "slug": "natural-product-score",
-    "priority_score": 161,
-    "last_test_date": "2026-07-06T09:35:28Z",
-    "last_packaging_date": "2026-10-07",
+    "repository_name": "eos8451",
+    "slug": "grover-esol",
+    "priority_score": 167,
+    "last_test_date": "2026-07-06T14:15:04Z",
+    "last_packaging_date": "2026-07-06",
     "open_issues": 0
   },
   {
-    "repository_name": "eos6o0z",
-    "slug": "grover-qm7",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T10:25:54Z",
+    "repository_name": "eos85a3",
+    "slug": "grover-lipo",
+    "priority_score": 167,
+    "last_test_date": "2026-07-06T14:00:16Z",
+    "last_packaging_date": "2026-07-06",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos2e3s",
+    "slug": "antimicrobial-activity-paeruginosa",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T11:08:52Z",
+    "last_packaging_date": "2026-12-06",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos5guo",
+    "slug": "erg-fingerprints",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T14:09:40Z",
+    "last_packaging_date": "2026-08-31",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos5jz9",
+    "slug": "ncats-cyp2c9",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T14:18:39Z",
+    "last_packaging_date": "2026-11-27",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos6m2k",
+    "slug": "mole-antimicrobial",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T12:55:01Z",
+    "last_packaging_date": "2026-07-07",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos6tpo",
+    "slug": "chebifier",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T15:04:46Z",
+    "last_packaging_date": "2026-09-17",
+    "open_issues": 0
+  },
+  {
+    "repository_name": "eos7a45",
+    "slug": "coprinet-molecule-price",
+    "priority_score": 166,
+    "last_test_date": "2026-07-07T13:09:27Z",
     "last_packaging_date": "2026-11-19",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos77w8",
-    "slug": "grover-sider",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T14:50:36Z",
-    "last_packaging_date": "2026-11-03",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos7ike",
-    "slug": "entry-rules",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T15:03:35Z",
-    "last_packaging_date": "2026-07-06",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos7jlv",
-    "slug": "gdbmedchem-similarity",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T14:27:03Z",
-    "last_packaging_date": "2026-10-15",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos7kpb",
-    "slug": "h3d-virtual-screening-cascade",
-    "priority_score": 160,
-    "last_test_date": "2026-07-07T06:53:05Z",
-    "last_packaging_date": "2026-11-24",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos7l5m",
-    "slug": "efflux-gram-negative",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T11:57:24Z",
-    "last_packaging_date": "2026-11-23",
-    "open_issues": 0
-  },
-  {
-    "repository_name": "eos7m30",
-    "slug": "admet-ai-exact",
-    "priority_score": 160,
-    "last_test_date": "2026-07-06T12:10:06Z",
-    "last_packaging_date": "2026-07-06",
     "open_issues": 0
   }
 ]
