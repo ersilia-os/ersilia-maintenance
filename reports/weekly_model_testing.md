@@ -1,7 +1,7 @@
 # 🧪 Weekly Model Testing Report
 ---
 
-**🗓️ Date:** 2026-12-14T10:10:10Z
+**🗓️ Date:** 2026-12-21T10:08:53Z
 
 This report summarizes the results of the **weekly shallow tests** run with the `ersilia` CLI on the selected repositories from `picked_weekly.json`.
 
@@ -24,13 +24,13 @@ ersilia test <repository_name> --shallow --from_github
 
 | 🧬 repository_name | 🪪 slug | 🧭 test | ⏰ test_date |
 |--------------------|---------|---------|--------------|
-| eos8fth | redial-2020 | ✅ | 2026-12-14T10:14:45Z |
-| eos8h6g | avalon | ✅ | 2026-12-14T10:17:32Z |
-| eos8ioa | natural-product-score | ✅ | 2026-12-14T10:20:22Z |
-| eos6o0z | grover-qm7 | ✅ | 2026-12-14T10:25:40Z |
-| eos77w8 | grover-sider | ✅ | 2026-12-14T10:30:34Z |
-| eos7ike | entry-rules | ✅ | 2026-12-14T10:34:27Z |
-| eos7jlv | gdbmedchem-similarity | 🚨 | 2026-12-14T10:36:34Z |
-| eos7kpb | h3d-virtual-screening-cascade | ✅ | 2026-12-14T10:40:52Z |
-| eos7l5m | efflux-gram-negative | ✅ | 2026-12-14T10:50:30Z |
-| eos7m30 | admet-ai-exact | 🚨 | 2026-12-14T10:56:12Z |
+| eos7ye0 | chemfh | ✅ | 2026-12-21T10:15:04Z |
+| eos81ew | ncats-pampa5 | ✅ | 2026-12-21T10:18:54Z |
+| eos8451 | grover-esol | ✅ | 2026-12-21T10:24:24Z |
+| eos85a3 | grover-lipo | ✅ | 2026-12-21T10:29:46Z |
+| eos2e3s | antimicrobial-activity-paeruginosa | 🚨 | 2026-12-21T10:36:43Z |
+| eos5guo | erg-fingerprints | ✅ | 2026-12-21T10:39:42Z |
+| eos5jz9 | ncats-cyp2c9 | ✅ | 2026-12-21T10:44:34Z |
+| eos6m2k | mole-antimicrobial | ✅ | 2026-12-21T10:50:02Z |
+| eos6tpo | chebifier | ✅ | 2026-12-21T11:05:08Z |
+| eos7a45 | coprinet-molecule-price | ✅ | 2026-12-21T11:09:33Z |
