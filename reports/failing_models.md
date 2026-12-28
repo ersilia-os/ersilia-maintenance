@@ -1,6 +1,6 @@
 # Failing Models Report
 
-**Generated:** 2026-12-21T11:09:57Z
+**Generated:** 2026-12-28T06:15:29Z
 
 Models with a failing last test outcome (Archived models excluded). Total: **3**
 
