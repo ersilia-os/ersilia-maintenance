@@ -1,7 +1,7 @@
 # 🧪 Weekly Model Testing Report
 ---
 
-**🗓️ Date:** 2026-12-21T10:08:53Z
+**🗓️ Date:** 2026-12-28T10:08:24Z
 
 This report summarizes the results of the **weekly shallow tests** run with the `ersilia` CLI on the selected repositories from `picked_weekly.json`.
 
@@ -24,13 +24,13 @@ ersilia test <repository_name> --shallow --from_github
 
 | 🧬 repository_name | 🪪 slug | 🧭 test | ⏰ test_date |
 |--------------------|---------|---------|--------------|
-| eos7ye0 | chemfh | ✅ | 2026-12-21T10:15:04Z |
-| eos81ew | ncats-pampa5 | ✅ | 2026-12-21T10:18:54Z |
-| eos8451 | grover-esol | ✅ | 2026-12-21T10:24:24Z |
-| eos85a3 | grover-lipo | ✅ | 2026-12-21T10:29:46Z |
-| eos2e3s | antimicrobial-activity-paeruginosa | 🚨 | 2026-12-21T10:36:43Z |
-| eos5guo | erg-fingerprints | ✅ | 2026-12-21T10:39:42Z |
-| eos5jz9 | ncats-cyp2c9 | ✅ | 2026-12-21T10:44:34Z |
-| eos6m2k | mole-antimicrobial | ✅ | 2026-12-21T10:50:02Z |
-| eos6tpo | chebifier | ✅ | 2026-12-21T11:05:08Z |
-| eos7a45 | coprinet-molecule-price | ✅ | 2026-12-21T11:09:33Z |
+| eos238c | mesh-therapeutic-use | ✅ | 2026-12-28T10:17:26Z |
+| eos2a9n | chembl-similarity | ✅ | 2026-12-28T10:25:02Z |
+| eos2ta5 | cardiotoxnet-herg | ✅ | 2026-12-28T10:29:02Z |
+| eos3wac | moldeberta-smiles-encoder | ✅ | 2026-12-28T10:33:18Z |
+| eos5jv3 | mycopermenet | ✅ | 2026-12-28T10:37:02Z |
+| eos69jj | neisseria-gonorrhoeae-activity | ✅ | 2026-12-28T10:42:19Z |
+| eos8lok | s2dv-hbv | ✅ | 2026-12-28T10:45:01Z |
+| eos93h2 | image-mol-gpcr | ✅ | 2026-12-28T10:47:54Z |
+| eos9f7c | paeruginosa-permeation | ✅ | 2026-12-28T10:55:11Z |
+| eos2hbd | passive-permeability | ✅ | 2026-12-28T11:00:49Z |
